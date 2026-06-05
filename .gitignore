@@ -1,0 +1,10 @@
+# Xcode / SwiftPM
+.DS_Store
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+xcuserdata/
+DerivedData/
+.build/
+.swiftpm/
+Package.resolved
+*.xcworkspace/xcuserdata/
